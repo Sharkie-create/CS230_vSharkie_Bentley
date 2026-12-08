@@ -2,8 +2,7 @@
 Name:       Shahe Charkoudian
 CS230:      Section 5
 Data:       power_plants_6_countries.csv, a six-country extract of the World Resources Institute Global Power Plant Database
-URL:        (add your Streamlit Community Cloud link after deploying)
-
+URL:        https://cs230vsharkiebentley-avkmgvqbk2hycp8nr5wjqh.streamlit.app/
 Description:
 This app is for a site-selection analyst at a data-center developer who
 is comparing Brazil, Canada, France, Germany, India and the United Kingdom
