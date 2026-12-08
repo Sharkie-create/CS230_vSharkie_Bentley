@@ -17,7 +17,7 @@ as places to build an AI data center. It answers three questions:
 LLM Used: Claude
 """
 #[DEPLOY]
-# Link: https://YOUR-APP-NAME.streamlit.app  (replace after deploying)
+# Link: https://cs230vsharkiebentley-avkmgvqbk2hycp8nr5wjqh.streamlit.app/
 #
 # Files: the CSV sits in a folder named data (all lowercase) next to
 # app.py, and DATA_PATH builds the path with os.path.join, so the same
